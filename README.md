@@ -43,6 +43,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 * [Clearbit](https://clearbit.com) - Real-time B2B data and enrichment APIs.
 * [Bombora](https://bombora.com) - B2B intent data based on content consumption.
 * [6sense](https://6sense.com) - Account-based intent and predictive analytics.
+* [Firmable API Starter Kit](https://github.com/Firmable/firmable-api-gtm-starter-kit) - Python and TypeScript recipes that call the Firmable REST API on a list of companies and write a report.
 * [G2 Buyer Intent](https://www.g2.com) - Software buyer signals from G2 review traffic.
 
 ## Sequencers & Outbound CRMs
