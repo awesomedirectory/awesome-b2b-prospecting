@@ -67,6 +67,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 ## Lead Generation & Lookup
 *Build target lists from public sources.*
 
+* [Firmable GTM Skills](https://github.com/Firmable/gtm-skills) - 22 GTM skills for the Firmable MCP, including prospecting, account briefs and lookalike lists.
 * [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) - Industry-standard B2B prospecting tool.
 * [Wiza](https://wiza.co) - LinkedIn Sales Navigator scraper that exports to email lists.
 * [Phantombuster](https://phantombuster.com) - LinkedIn and other channel automation.
