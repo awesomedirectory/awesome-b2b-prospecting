@@ -44,6 +44,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 * [Bombora](https://bombora.com) - B2B intent data based on content consumption.
 * [6sense](https://6sense.com) - Account-based intent and predictive analytics.
 * [G2 Buyer Intent](https://www.g2.com) - Software buyer signals from G2 review traffic.
+* [Tell](https://usetell.dev) - Verified work emails from a name and domain, plus buying signals from company sites and a first line per lead.
 
 ## Sequencers & Outbound CRMs
 *Send and orchestrate multi-touch outreach.*
