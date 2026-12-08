@@ -67,6 +67,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 ## Lead Generation & Lookup
 *Build target lists from public sources.*
 
+* [LeadRadar](https://leadradar.pro) - Windows app that exports Google Maps business listings and emails found on their websites to CSV.
 * [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) - Industry-standard B2B prospecting tool.
 * [Wiza](https://wiza.co) - LinkedIn Sales Navigator scraper that exports to email lists.
 * [Phantombuster](https://phantombuster.com) - LinkedIn and other channel automation.
