@@ -25,6 +25,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 * [ZoomInfo](https://zoominfo.com) - Enterprise-grade B2B contact database with intent data.
 * [Lusha](https://lusha.com) - B2B contact platform focused on phone numbers and direct dials.
 * [Cognism](https://cognism.com) - GDPR-compliant contact database with phone-verified mobiles.
+* [Graviola](https://graviola.dev) - People search and available work contacts for B2B prospecting, with MCP and REST API access; free, Pro $40/month or $348/year per workspace..
 * [SignalHire](https://signalhire.com) - Email and phone finder across LinkedIn and the web.
 
 ## Email Verification
