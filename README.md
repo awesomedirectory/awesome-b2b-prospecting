@@ -26,6 +26,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 * [Lusha](https://lusha.com) - B2B contact platform focused on phone numbers and direct dials.
 * [Cognism](https://cognism.com) - GDPR-compliant contact database with phone-verified mobiles.
 * [SignalHire](https://signalhire.com) - Email and phone finder across LinkedIn and the web.
+* [Caravan Leads](https://caravanleads.com) - Ready contact lists of importers and distributors in emerging markets (Gulf, Africa, Asia); counts published openly.
 
 ## Email Verification
 *Clean lists before sending to protect deliverability.*
