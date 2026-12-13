@@ -67,6 +67,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 ## Lead Generation & Lookup
 *Build target lists from public sources.*
 
+* [Lead Scorer](https://lead-scorer.com/mcp-server) - Qualify B2B prospects, review market signals, and track opportunities through closing via a hosted MCP server.
 * [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions) - Industry-standard B2B prospecting tool.
 * [Wiza](https://wiza.co) - LinkedIn Sales Navigator scraper that exports to email lists.
 * [Phantombuster](https://phantombuster.com) - LinkedIn and other channel automation.
