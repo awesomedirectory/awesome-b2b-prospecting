@@ -49,6 +49,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 *Send and orchestrate multi-touch outreach.*
 
 * [Lemlist](https://lemlist.com) - Cold email sequencing with personalization at scale.
+* [LinkedCamp](https://www.linkedcamp.com) - LinkedIn and email outreach with campaigns, sequences and a unified inbox, controllable from an AI assistant (maker submission).
 * [Smartlead](https://smartlead.ai) - Multi-domain cold email infrastructure with built-in warmup.
 * [Instantly](https://instantly.ai) - Cold email outreach with deliverability network.
 * [Reply.io](https://reply.io) - Multichannel sales engagement (email + LinkedIn + calls).
