@@ -34,6 +34,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 * [ZeroBounce](https://zerobounce.net) - Email validation, scoring, and abuse detection.
 * [Hunter](https://hunter.io) - Find and verify professional email addresses.
 * [Clearout](https://clearout.io) - Bulk and instant email verification.
+* [Email Validation](https://email-validation.org/) - Email verification for single addresses and lists, with a REST API and one-time credit packs.
 * [MillionVerifier](https://millionverifier.com) - High-volume email verification at low cost.
 
 ## Enrichment & Intent Data
