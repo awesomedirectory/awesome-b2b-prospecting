@@ -54,6 +54,7 @@ This list covers the full prospecting workflow — finding decision-makers, enri
 * [Reply.io](https://reply.io) - Multichannel sales engagement (email + LinkedIn + calls).
 * [Outreach](https://outreach.io) - Enterprise sales engagement platform.
 * [Salesloft](https://salesloft.com) - Enterprise sales engagement and conversation intelligence.
+* [Bulko](https://bulko.io) - Cold email campaigns with included sending infrastructure, follow-ups, a reply inbox, and bulk email verification.
 
 ## Deliverability & Inbox Warmup
 *Make sure your messages actually land.*
